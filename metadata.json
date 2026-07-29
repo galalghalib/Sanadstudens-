@@ -1,0 +1,6 @@
+{
+  "name": "سند | للخدمات الطلابية - SANAD Student Services",
+  "description": "منصة سند للخدمات الطلابية والأكاديمية والبحثية لطلاب الجامعات السعودية. أبحاث علمية، مشاريع تخرج، تحليل إحصائي، مشاريع برمجية وتقارير بجودة عالية وسرية تامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
